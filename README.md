@@ -1,5 +1,7 @@
 # Portfólio — Bruno Henrique
 
+### ▶ [Abrir o portfólio ao vivo](https://portfolio-bruno-pied.vercel.app) · [Demo do sistema de orçamentos](https://demo-sistema-orcamentos.vercel.app)
+
 Site estático de portfólio freelancer: HTML, CSS e JavaScript puros, sem dependência paga e sem build.
 
 ## Como abrir
@@ -19,11 +21,11 @@ python3 -m http.server 8000
 
 ## Antes de publicar
 
-- [x] CTA com LinkedIn real + GitHub (sem WhatsApp/telefone/e-mail por enquanto).
-- [ ] Trocar “Repositório em breve” pelo link do sistema de orçamentos quando ele subir ao GitHub.
-- [ ] Remover `noindex` do `index.html` e adicionar canonical/Open Graph com a URL final.
+- [x] CTA com WhatsApp, e-mail, LinkedIn e GitHub autorizados por Bruno.
+- [x] Link do sistema de orçamentos no GitHub.
+- [x] Remover `noindex` do `index.html` para publicação.
 - [ ] Adicionar foto profissional, se Bruno enviar (currículos não trazem foto).
-- [ ] Publicar só após aprovação de Bruno.
+- [x] Publicação aprovada por Bruno em 19/12/2026.
 
 
-Contato público: LinkedIn https://www.linkedin.com/in/bruno-henrique-costa e GitHub https://github.com/11Bruno11. Sem telefone/e-mail pessoal. Manter `noindex` até publicação aprovada.
+Contato público autorizado por Bruno em 19/12/2026: WhatsApp (31) 97151-1486, e-mail brunohen0202@gmail.com, LinkedIn https://www.linkedin.com/in/bruno-henrique-costa e GitHub https://github.com/11Bruno11. Demo do sistema: https://demo-sistema-orcamentos.vercel.app
