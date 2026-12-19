@@ -24,3 +24,6 @@ python3 -m http.server 8000
 - [ ] Remover `noindex` do `index.html` e adicionar canonical/Open Graph com a URL final.
 - [ ] Adicionar foto profissional e LinkedIn, se Bruno quiser.
 - [ ] Publicar só após aprovação de Bruno.
+
+
+Contato público: LinkedIn https://www.linkedin.com/in/bruno-henrique-costa e GitHub https://github.com/11Bruno11. Sem telefone/e-mail pessoal. Manter `noindex` até publicação aprovada.
