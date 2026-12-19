@@ -1,0 +1,26 @@
+# Portfólio — Bruno Henrique
+
+Site estático de portfólio freelancer: HTML, CSS e JavaScript puros, sem dependência paga e sem build.
+
+## Como abrir
+
+Abra `index.html` no navegador ou sirva a pasta:
+
+```bash
+python3 -m http.server 8000
+# http://localhost:8000
+```
+
+## Estrutura
+
+- `index.html` — conteúdo: hero, serviços nas duas trilhas (PHP/MySQL/JavaScript e Power Platform/Dynamics 365), projetos, processo, sobre e CTA.
+- `css/style.css` — identidade azul-marinho, branco e verde-lima; layout responsivo e animações leves com `prefers-reduced-motion`.
+- `js/main.js` — revelação por rolagem e barra de progresso. A página funciona sem JavaScript.
+
+## Antes de publicar
+
+- [ ] Trocar o CTA “Contato direto — em breve” pelo contato real aprovado por Bruno.
+- [ ] Trocar “Repositório em breve” pelo link do sistema de orçamentos quando ele subir ao GitHub.
+- [ ] Remover `noindex` do `index.html` e adicionar canonical/Open Graph com a URL final.
+- [ ] Adicionar foto profissional e LinkedIn, se Bruno quiser.
+- [ ] Publicar só após aprovação de Bruno.
