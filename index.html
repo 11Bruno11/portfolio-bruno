@@ -5,12 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Bruno Henrique — Desenvolvedor Full Stack e Power Platform</title>
 <meta name="description" content="Bruno Henrique: desenvolvedor full stack PHP, MySQL, JavaScript e jQuery, com Power Platform e Dynamics 365. Sistemas internos, manutenção e automação para pequenas empresas.">
-<meta name="robots" content="noindex, nofollow">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Bruno Henrique — Desenvolvedor Full Stack e Power Platform">
 <meta property="og:description" content="Sistemas internos PHP/MySQL, manutenção e automação com Power Platform e Dynamics 365.">
 <meta property="og:locale" content="pt_BR">
-<!-- TODO Bruno: remover noindex e adicionar canonical/OG com a URL final ao publicar. -->
+<meta property="og:url" content="https://portfolio-bruno-pied.vercel.app/">
+<link rel="canonical" href="https://portfolio-bruno-pied.vercel.app/">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a2342'/%3E%3Ctext x='32' y='42' font-family='Arial,sans-serif' font-size='26' font-weight='700' fill='%23a3e635' text-anchor='middle'%3EBH%3C/text%3E%3C/svg%3E">
 <link rel="stylesheet" href="css/style.css">
 </head>
@@ -36,13 +36,32 @@
   <!-- HERO -->
   <section class="hero" id="inicio">
     <div class="hero-grade" aria-hidden="true"></div>
+    <div class="orbe orbe-lima" aria-hidden="true"></div>
+    <div class="orbe orbe-azul" aria-hidden="true"></div>
     <div class="container hero-conteudo">
       <p class="rotulo reveal">PHP · MySQL · JavaScript · Power Platform · Dynamics 365</p>
       <h1 class="reveal">Sistema que resolve<br>o trabalho manual<br><span class="destaque">da sua empresa.</span></h1>
       <p class="hero-sub reveal">Sou <strong>Bruno Henrique</strong>, desenvolvedor full stack com <strong>3 anos e 4 meses</strong> como Desenvolvedor Pleno I em sistemas web corporativos usados por <strong>mais de 10 clientes</strong> — PHP 7/8, MySQL, SQL Server, JavaScript, jQuery e REST API. Também construo apps e automações com Power Apps, Power Automate, Dataverse e plugin C#/.NET no Dynamics 365.</p>
       <div class="hero-acoes reveal">
         <a class="botao botao-principal" href="#projetos">Ver projetos</a>
-        <a class="botao botao-contorno" href="#servicos">O que eu faço</a>
+        <a class="botao botao-contorno" href="https://wa.me/5531971511486?text=Ol%C3%A1%20Bruno%2C%20vi%20seu%20portf%C3%B3lio%20e%20quero%20falar%20sobre%20um%20sistema/automa%C3%A7%C3%A3o." target="_blank" rel="noopener">Chamar no WhatsApp</a>
+      </div>
+      <div class="hero-cena" aria-hidden="true">
+        <div class="cena-3d" id="cena-3d">
+          <div class="cartao-3d cartao-principal" data-depth="14">
+            <div class="janela-topo"><span></span><span></span><span></span></div>
+            <div class="cartao-corpo">
+              <p class="cartao-titulo">Sistema de orçamentos</p>
+              <div class="mini-cards"><b></b><b></b><b></b></div>
+              <div class="mini-linhas"><i></i><i></i><i></i></div>
+              <p class="cartao-status"><span class="ponto-vivo"></span> Demo ao vivo no ar</p>
+            </div>
+          </div>
+          <div class="chip-3d chip-php" data-depth="34">PHP · MySQL</div>
+          <div class="chip-3d chip-power" data-depth="26">Power Automate</div>
+          <div class="chip-3d chip-dynamics" data-depth="42">Dynamics 365</div>
+          <div class="chip-3d chip-csharp" data-depth="20">C#/.NET</div>
+        </div>
       </div>
       <dl class="hero-numeros reveal">
         <div><dt>3 anos e 4 meses</dt><dd>em sistema web corporativo</dd></div>
@@ -68,7 +87,7 @@
       <p class="secao-sub reveal">Você sabe exatamente o que está contratando, o que entra na entrega e o que fica de fora.</p>
 
       <div class="trilhas">
-        <article class="trilha reveal">
+        <article class="trilha reveal tilt">
           <p class="trilha-numero">01</p>
           <h3>Sistemas web<br>PHP / MySQL / JavaScript</h3>
           <p class="trilha-desc">Para quem já tem sistema e precisa que ele volte a funcionar bem — ou para quem ainda controla tudo em planilha e caderno.</p>
@@ -82,7 +101,7 @@
           </ul>
         </article>
 
-        <article class="trilha trilha-escura reveal">
+        <article class="trilha trilha-escura reveal tilt">
           <p class="trilha-numero">02</p>
           <h3>Power Platform<br>Dynamics 365</h3>
           <p class="trilha-desc">Para equipe que já usa Microsoft e quer parar de aprovar, avisar e atualizar registro na mão.</p>
@@ -121,28 +140,32 @@
             </div>
           </div>
           <div class="projeto-texto">
-            <p class="projeto-tag">Demonstrativo · em construção</p>
+            <p class="projeto-tag">Demonstrativo · demo ao vivo + validado com Docker</p>
             <h3>Sistema de orçamentos</h3>
-            <p>Sistema interno para pequena empresa sair da planilha: login, dashboard com indicadores, cadastro de clientes e orçamentos com status e busca. Dados fictícios, código aberto para mostrar como trabalho.</p>
+            <p>Sistema interno para pequena empresa sair da planilha: login, dashboard com indicadores, cadastro de clientes e orçamentos com status e busca. Dados fictícios, código aberto para mostrar como trabalho. A demo ao vivo roda no navegador para você testar agora; a versão real é PHP + MySQL, validada com Docker.</p>
             <p class="tecnologias">PHP · MySQL · PDO · JavaScript · jQuery</p>
-            <!-- TODO Bruno: trocar pelo link do repositório quando subir ao GitHub. -->
-            <a class="projeto-link" href="https://github.com/11Bruno11/sistema-orcamentos-php" target="_blank" rel="noopener">Ver no GitHub →</a>
+            <div class="projeto-acoes">
+              <a class="botao botao-principal botao-demo" href="https://demo-sistema-orcamentos.vercel.app" target="_blank" rel="noopener">▶ Abrir demo ao vivo</a>
+              <a class="projeto-link" href="https://github.com/11Bruno11/sistema-orcamentos-php" target="_blank" rel="noopener">Ver código no GitHub →</a>
+            </div>
           </div>
         </article>
 
-        <article class="projeto reveal">
+        <article class="projeto reveal tilt">
           <p class="projeto-tag">Especialização AlfaPeople · Dynamics 365</p>
           <h3>CRM de Atendimento — AlphaPeople TCC</h3>
           <p>Projeto da especialização + TCC: tabelas e relacionamentos no Dataverse, aplicativo Model-driven, fluxos no Power Automate, Business Rules, JavaScript, Ribbon Workbench, solução gerenciada e plugin em C# com SDK Dynamics 365.</p>
           <p class="tecnologias">C#/.NET · Dataverse · Power Apps · Power Automate · JavaScript</p>
+          <p class="projeto-nota">Roda dentro do Dynamics 365, então não tem demo pública — o código e a documentação estão no GitHub.</p>
           <a class="projeto-link" href="https://github.com/11Bruno11/AlphaPeopleTCC" target="_blank" rel="noopener">Ver no GitHub →</a>
         </article>
 
-        <article class="projeto reveal">
+        <article class="projeto reveal tilt">
           <p class="projeto-tag">Estudo · C#/.NET em evolução</p>
           <h3>Dungeon Crawler CLI</h3>
           <p>Jogo de terminal em C#: exploração, combate e progressão. Parte da minha evolução prática em C#/.NET, além do plugin de Dataverse.</p>
           <p class="tecnologias">C# · .NET · CLI</p>
+          <p class="projeto-nota">É jogo de terminal, então a prova é o código no GitHub.</p>
           <a class="projeto-link" href="https://github.com/11Bruno11/dungeon-crawler-cli" target="_blank" rel="noopener">Ver no GitHub →</a>
         </article>
       </div>
@@ -188,8 +211,10 @@
       <h2>Tem um sistema para consertar<br>ou um processo para automatizar?</h2>
       <p>Me conta o problema. Eu respondo com o caminho, o prazo e o preço — sem compromisso.</p>
       <div class="hero-acoes">
-        <a class="botao botao-principal" href="https://www.linkedin.com/in/bruno-henrique-costa" target="_blank" rel="noopener">Falar no LinkedIn</a>
-        <a class="botao botao-contorno" href="https://github.com/11Bruno11" target="_blank" rel="noopener">Ver meu GitHub</a>
+        <a class="botao botao-principal" href="https://wa.me/5531971511486?text=Ol%C3%A1%20Bruno%2C%20vi%20seu%20portf%C3%B3lio%20e%20quero%20falar%20sobre%20um%20sistema/automa%C3%A7%C3%A3o." target="_blank" rel="noopener">WhatsApp (31) 97151-1486</a>
+        <a class="botao botao-contorno" href="mailto:brunohen0202@gmail.com">Enviar e-mail</a>
+        <a class="botao botao-contorno" href="https://www.linkedin.com/in/bruno-henrique-costa" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="botao botao-contorno" href="https://github.com/11Bruno11" target="_blank" rel="noopener">GitHub</a>
       </div>
     </div>
   </section>
@@ -198,7 +223,7 @@
 <footer class="rodape">
   <div class="container rodape-conteudo">
     <p><strong>Bruno Henrique</strong> · Desenvolvedor Full Stack e Power Platform</p>
-    <p><a href="https://github.com/11Bruno11" target="_blank" rel="noopener">github.com/11Bruno11</a> · <a href="https://www.linkedin.com/in/bruno-henrique-costa" target="_blank" rel="noopener">linkedin.com/in/bruno-henrique-costa</a></p>
+    <p><a href="https://wa.me/5531971511486?text=Ol%C3%A1%20Bruno%2C%20vi%20seu%20portf%C3%B3lio%20e%20quero%20falar%20sobre%20um%20sistema/automa%C3%A7%C3%A3o." target="_blank" rel="noopener">WhatsApp (31) 97151-1486</a> · <a href="mailto:brunohen0202@gmail.com">brunohen0202@gmail.com</a> · <a href="https://github.com/11Bruno11" target="_blank" rel="noopener">GitHub</a> · <a href="https://www.linkedin.com/in/bruno-henrique-costa" target="_blank" rel="noopener">LinkedIn</a></p>
   </div>
 </footer>
 
