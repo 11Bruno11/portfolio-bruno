@@ -19,10 +19,10 @@ python3 -m http.server 8000
 
 ## Antes de publicar
 
-- [ ] Trocar o CTA “Contato direto — em breve” pelo contato real aprovado por Bruno.
+- [x] CTA com LinkedIn real + GitHub (sem WhatsApp/telefone/e-mail por enquanto).
 - [ ] Trocar “Repositório em breve” pelo link do sistema de orçamentos quando ele subir ao GitHub.
 - [ ] Remover `noindex` do `index.html` e adicionar canonical/Open Graph com a URL final.
-- [ ] Adicionar foto profissional e LinkedIn, se Bruno quiser.
+- [ ] Adicionar foto profissional, se Bruno enviar (currículos não trazem foto).
 - [ ] Publicar só após aprovação de Bruno.
 
 
