@@ -29,7 +29,7 @@ Depois abra `http://localhost:8000` no navegador. Também funciona abrindo o `in
 
 ## Projetos exibidos
 
-Só projetos com demonstração rodando: OrçaPro (demo ao vivo), este portfólio e prévias demonstrativas de landing pages publicadas.
+Só projetos com demonstração rodando, cada card com foto real do início da página: OrçaPro, este portfólio, Apura Arquitetura, Naiguel Gomes Advocacia, HS Refrigeração Automotiva (prévias demonstrativas) e NavalhaPro (SaaS de agendamento).
 
 ## Contato
 
