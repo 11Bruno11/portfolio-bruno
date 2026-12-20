@@ -2,26 +2,38 @@
 
 ### ▶ [Abrir o portfólio ao vivo](https://portfolio-bruno-pied.vercel.app) · [Demo do sistema de orçamentos](https://demo-sistema-orcamentos.vercel.app)
 
-Site estático de portfólio freelancer: HTML, CSS e JavaScript puros, sem dependência paga e sem build.
+Portfólio pessoal de Bruno Henrique, desenvolvedor full stack, posicionado para:
 
-## Como abrir
-
-Abra `index.html` no navegador ou sirva a pasta:
-
-```bash
-python3 -m http.server 8000
-# http://localhost:8000
-```
+- **Landing pages premium** que transformam visita em pedido de orçamento no WhatsApp
+- **SaaS e sistemas web sob medida** (login, dashboard, cadastros, relatórios e APIs)
+- **Manutenção backend** em sistemas existentes (bugs, performance, SQL e integrações)
 
 ## Estrutura
 
-- `index.html` — conteúdo: hero, serviços nas duas trilhas (PHP/MySQL/JavaScript e Power Platform/Dynamics 365), projetos, processo, sobre e CTA.
-- `css/style.css` — identidade azul-marinho, branco e verde-lima; layout responsivo e animações leves com `prefers-reduced-motion`.
-- `js/main.js` — revelação por rolagem e barra de progresso. A página funciona sem JavaScript.
+Site estático em HTML, CSS e JavaScript, sem build e sem CDN. Movimento ligado à rolagem (manifesto palavra por palavra, processo horizontal, títulos em parallax), partículas ambientes em canvas, órbita elíptica de serviços e retrato de partículas amostrado da foto real.
+
+- `index.html` — conteúdo e estrutura
+- `css/style.css` — visual (dark premium + editorial claro, acento laranja)
+- `js/main.js` — animações scrubbed ao scroll com inércia suave (um único scroll suavizado para tudo), partículas ambientes, órbita elíptica, partículas, filtros, slider antes/depois, acordeão, tilt 3D e botões magnéticos
+- `assets/bruno-foto.jpg` — foto usada no topo da página e no retrato de partículas
+
+## Como testar localmente
+
+Na pasta do projeto:
+
+```bash
+python3 -m http.server 8000
+```
+
+Depois abra `http://localhost:8000` no navegador. Também funciona abrindo o `index.html` direto, mas o servidor local reproduz melhor o ambiente publicado.
+
+## Projetos exibidos
+
+Só projetos com demonstração rodando: OrçaPro (demo ao vivo), este portfólio e prévias demonstrativas de landing pages publicadas.
 
 ## Contato
 
 - WhatsApp: (31) 97151-1486
 - E-mail: brunohen0202@gmail.com
-- LinkedIn: https://www.linkedin.com/in/bruno-henrique-costa
 - GitHub: https://github.com/11Bruno11
+- LinkedIn: https://www.linkedin.com/in/bruno-henrique-costa
