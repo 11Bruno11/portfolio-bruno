@@ -3,229 +3,296 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Bruno Henrique — Desenvolvedor Full Stack e Power Platform</title>
-<meta name="description" content="Bruno Henrique: desenvolvedor full stack PHP, MySQL, JavaScript e jQuery, com Power Platform e Dynamics 365. Sistemas internos, manutenção e automação para pequenas empresas.">
-<meta property="og:type" content="website">
-<meta property="og:title" content="Bruno Henrique — Desenvolvedor Full Stack e Power Platform">
-<meta property="og:description" content="Sistemas internos PHP/MySQL, manutenção e automação com Power Platform e Dynamics 365.">
-<meta property="og:locale" content="pt_BR">
-<meta property="og:url" content="https://portfolio-bruno-pied.vercel.app/">
+<title>Bruno Henrique — Landing Pages, SaaS e Manutenção Backend</title>
 <link rel="canonical" href="https://portfolio-bruno-pied.vercel.app/">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a2342'/%3E%3Ctext x='32' y='42' font-family='Arial,sans-serif' font-size='26' font-weight='700' fill='%23a3e635' text-anchor='middle'%3EBH%3C/text%3E%3C/svg%3E">
+<meta property="og:url" content="https://portfolio-bruno-pied.vercel.app/">
+<meta property="og:type" content="website">
+<meta name="description" content="Bruno Henrique, desenvolvedor full stack. Landing pages premium que vendem, SaaS e sistemas web sob medida e manutenção backend em PHP, MySQL, SQL e JavaScript.">
+<meta property="og:title" content="Bruno Henrique — Landing Pages, SaaS e Backend">
+<meta property="og:description" content="Sites que vendem. Sistemas que aguentam o tranco. 3 anos e 4 meses construindo sistemas web corporativos.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23070708'/%3E%3Ctext x='32' y='42' font-family='Arial Black,Arial' font-size='24' font-weight='900' fill='%23ff5a1f' text-anchor='middle'%3EBH%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;500;600;700;800&family=Caveat:wght@600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-<a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
-<div class="progresso" aria-hidden="true"><span id="progresso-barra"></span></div>
+<canvas id="ambient" aria-hidden="true"></canvas>
+<div class="preloader" id="preloader" aria-hidden="true"><p class="pre-name">BRUNO<span>HENRIQUE</span></p><p class="pre-count mono" id="preCount">0%</p><span class="pre-bar"><i id="preBar"></i></span></div>
+<div class="scroll-progress" aria-hidden="true"><i id="scrollProgress"></i></div>
 
-<header class="topo">
-  <a class="marca" href="#inicio" aria-label="Bruno Henrique — início">
-    <span class="marca-simbolo" aria-hidden="true">BH</span>
-    <span class="marca-texto">Bruno Henrique<small>desenvolvedor freelancer</small></span>
-  </a>
-  <nav class="menu" aria-label="Navegação principal">
-    <a href="#servicos">Serviços</a>
-    <a href="#projetos">Projetos</a>
-    <a href="#processo">Como trabalho</a>
-    <a href="#sobre">Sobre</a>
-  </nav>
-  <a class="botao botao-pequeno" href="https://github.com/11Bruno11" target="_blank" rel="noopener">GitHub</a>
+<header class="topbar">
+  <a class="brand" href="#inicio" aria-label="Bruno Henrique — início"><span class="brand-mark">BH</span><span class="brand-name">BRUNO HENRIQUE</span></a>
+  <p class="topbar-role mono" data-scramble>FULL STACK · PHP / SQL / JS</p>
+  <a class="topbar-cta magnetic" href="https://wa.me/5531971511486?text=Ol%C3%A1%2C%20Bruno!%20Vi%20seu%20portf%C3%B3lio%20e%20quero%20conversar%20sobre%20um%20projeto." target="_blank" rel="noopener">Pedir orçamento ↗</a>
 </header>
 
-<main id="conteudo">
-  <!-- HERO -->
-  <section class="hero" id="inicio">
-    <div class="hero-grade" aria-hidden="true"></div>
-    <div class="orbe orbe-lima" aria-hidden="true"></div>
-    <div class="orbe orbe-azul" aria-hidden="true"></div>
-    <div class="container hero-conteudo">
-      <p class="rotulo reveal">PHP · MySQL · JavaScript · Power Platform · Dynamics 365</p>
-      <h1 class="reveal">Sistema que resolve<br>o trabalho manual<br><span class="destaque">da sua empresa.</span></h1>
-      <p class="hero-sub reveal">Sou <strong>Bruno Henrique</strong>, desenvolvedor full stack com <strong>3 anos e 4 meses</strong> como Desenvolvedor Pleno I em sistemas web corporativos usados por <strong>mais de 10 clientes</strong> — PHP 7/8, MySQL, SQL Server, JavaScript, jQuery e REST API. Também construo apps e automações com Power Apps, Power Automate, Dataverse e plugin C#/.NET no Dynamics 365.</p>
-      <div class="hero-acoes reveal">
-        <a class="botao botao-principal" href="#projetos">Ver projetos</a>
-        <a class="botao botao-contorno" href="https://wa.me/5531971511486?text=Ol%C3%A1%20Bruno%2C%20vi%20seu%20portf%C3%B3lio%20e%20quero%20falar%20sobre%20um%20sistema/automa%C3%A7%C3%A3o." target="_blank" rel="noopener">Chamar no WhatsApp</a>
-      </div>
-      <div class="hero-cena" aria-hidden="true">
-        <div class="cena-3d" id="cena-3d">
-          <div class="cartao-3d cartao-principal" data-depth="14">
-            <div class="janela-topo"><span></span><span></span><span></span></div>
-            <div class="cartao-corpo">
-              <p class="cartao-titulo">Sistema de orçamentos</p>
-              <div class="mini-cards"><b></b><b></b><b></b></div>
-              <div class="mini-linhas"><i></i><i></i><i></i></div>
-              <p class="cartao-status"><span class="ponto-vivo"></span> Demo ao vivo no ar</p>
-            </div>
+<main>
+<!-- HERO: nome gigante atrás da foto real, wireframe -> final, glitch -->
+<section class="hero" id="inicio">
+  <div class="blueprint" aria-hidden="true"></div>
+  <span class="orb orb-1" aria-hidden="true"></span><span class="orb orb-2" aria-hidden="true"></span><span class="orb orb-3" aria-hidden="true"></span>
+  <p class="hero-giant" id="heroGiant" aria-hidden="true">BRUNO</p>
+  <div class="wireframe" id="heroWire" aria-hidden="true">
+    <span class="wf-box" style="left:4%;top:16%;width:46%;height:12%"></span>
+    <span class="wf-box" style="left:4%;top:32%;width:52%;height:26%"></span>
+    <span class="wf-box" style="left:4%;top:62%;width:22%;height:8%"></span>
+    <span class="wf-box" style="right:5%;top:18%;width:30%;height:62%"></span>
+    <span class="wf-tag mono" style="left:4%;top:12%">hero / headline</span>
+    <span class="wf-tag mono" style="right:5%;top:14%">foto real</span>
+    <span class="wf-line" style="left:6%;top:38%;width:40%"></span>
+    <span class="wf-line" style="left:6%;top:44%;width:34%"></span>
+    <span class="wf-line" style="left:6%;top:50%;width:44%"></span>
+  </div>
+  <div class="wrap hero-inner" id="heroInner">
+   <div class="hero-copy">
+    <p class="badge"><span class="dot" aria-hidden="true"></span> DISPONÍVEL PARA NOVOS PROJETOS</p>
+    <p class="hero-script">oi, eu sou o Bruno —</p>
+    <h1 class="glitch" data-text="Sites que vendem. Sistemas que aguentam o tranco.">Sites que <span class="hl">vendem</span>.<br>Sistemas que aguentam o tranco.</h1>
+    <p class="hero-sub">Desenvolvedor full stack com <strong>3 anos e 4 meses</strong> construindo sistemas web corporativos usados por <strong>mais de 10 clientes</strong>. Hoje ajudo empresas e empreendedores com landing pages premium, SaaS sob medida e manutenção backend sem enrolação.</p>
+    <div class="hero-actions">
+      <a class="btn btn-accent magnetic" href="https://wa.me/5531971511486?text=Ol%C3%A1%2C%20Bruno!%20Vi%20seu%20portf%C3%B3lio%20e%20quero%20conversar%20sobre%20um%20projeto." target="_blank" rel="noopener">Chamar no WhatsApp</a>
+      <a class="btn btn-ghost magnetic" href="#projetos">Ver projetos ↓</a>
+    </div>
+    <dl class="hero-numbers">
+      <div><dt class="mono">EXPERIÊNCIA</dt><dd><span data-count="3">0</span> anos e <span data-count="4">0</span> meses</dd></div>
+      <div><dt class="mono">SISTEMAS EM USO</dt><dd>+<span data-count="10">0</span> clientes corporativos</dd></div>
+      <div><dt class="mono">FRENTES</dt><dd><span data-count="3">0</span> frentes de trabalho</dd></div>
+    </dl>
+   </div>
+   <figure class="hero-photo" id="heroPhoto" data-tilt>
+     <span class="photo-glow" aria-hidden="true"></span>
+     <img src="assets/bruno-foto.jpg" alt="Bruno Henrique, desenvolvedor full stack" width="900" height="1200" fetchpriority="high">
+     <span class="photo-chip chip-a mono" aria-hidden="true">PHP · MYSQL · SQL</span>
+     <span class="photo-chip chip-b mono" aria-hidden="true">LANDING · SAAS</span>
+     <span class="photo-chip chip-c mono" aria-hidden="true">3 ANOS E 4 MESES</span>
+     <figcaption class="mono">BRUNO HENRIQUE — FULL STACK</figcaption>
+   </figure>
+  </div>
+
+  <div class="wrap">
+    <div class="mock" id="mock" data-tilt-soft role="img" aria-label="Ilustração de um dashboard de sistema de orçamentos construído em código">
+      <div class="mock-bar"><span></span><span></span><span></span><p class="mono">app.orcapro — dashboard</p></div>
+      <div class="mock-body">
+        <aside class="mock-side" aria-hidden="true">
+          <p class="mock-logo">Orça<b>Pro</b></p>
+          <ul><li class="on">Dashboard</li><li>Orçamentos</li><li>Clientes</li><li>Relatórios</li><li>Configurações</li></ul>
+        </aside>
+        <div class="mock-main" aria-hidden="true">
+          <svg class="mock-line" viewBox="0 0 600 120" preserveAspectRatio="none"><polyline id="mockPoly" points="0,95 80,80 160,88 240,55 320,65 400,35 480,42 600,12" fill="none" stroke="#b6f09c" stroke-width="4"/></svg>
+          <div class="mock-kpis">
+            <div><small>ORÇAMENTOS / MÊS</small><strong>128</strong><em>+18%</em></div>
+            <div><small>APROVADOS</small><strong>74</strong><em>58% conv.</em></div>
+            <div><small>EM ABERTO</small><strong>R$ 96 mil</strong><em>pipeline</em></div>
           </div>
-          <div class="chip-3d chip-php" data-depth="34">PHP · MySQL</div>
-          <div class="chip-3d chip-power" data-depth="26">Power Automate</div>
-          <div class="chip-3d chip-dynamics" data-depth="42">Dynamics 365</div>
-          <div class="chip-3d chip-csharp" data-depth="20">C#/.NET</div>
+          <div class="mock-chart"><i style="--h:38%"></i><i style="--h:55%"></i><i style="--h:44%"></i><i style="--h:70%"></i><i style="--h:62%"></i><i style="--h:88%"></i><i style="--h:100%"></i></div>
+          <div class="mock-rows"><p><span>#1042 · Cozinha planejada</span><b class="ok">Aprovado</b></p><p><span>#1043 · Fachada de vidro</span><b class="wait">Aguardando</b></p><p><span>#1044 · Portão sob medida</span><b class="ok">Aprovado</b></p></div>
         </div>
       </div>
-      <dl class="hero-numeros reveal">
-        <div><dt>3 anos e 4 meses</dt><dd>em sistema web corporativo</dd></div>
-        <div><dt>10+ clientes</dt><dd>usando os sistemas que mantive</dd></div>
-        <div><dt>2 trilhas</dt><dd>PHP/MySQL e Power Platform</dd></div>
-        <div><dt>Escopo fechado</dt><dd>preço e prazo antes de começar</dd></div>
-      </dl>
     </div>
-  </section>
+    <p class="mock-caption mono">↑ DEMO REAL DO ORÇAPRO — LINK NOS PROJETOS · DADOS FICTÍCIOS</p>
+  </div>
+</section>
 
-  <div class="faixa" aria-hidden="true">
-    <div class="faixa-trilho">
-      <span>PHP 7/8</span><span>MySQL</span><span>SQL Server</span><span>JavaScript</span><span>jQuery</span><span>REST API</span><span>Power Apps</span><span>Power Automate</span><span>Dataverse</span><span>Dynamics 365</span><span>C#/.NET</span>
-      <span>PHP 7/8</span><span>MySQL</span><span>SQL Server</span><span>JavaScript</span><span>jQuery</span><span>REST API</span><span>Power Apps</span><span>Power Automate</span><span>Dataverse</span><span>Dynamics 365</span><span>C#/.NET</span>
+<div class="marquee" aria-hidden="true"><div class="marquee-track" id="marqueeTrack">
+  <span>LANDING PAGES ✦ SAAS ✦ SISTEMAS WEB ✦ MANUTENÇÃO BACKEND ✦ PHP ✦ MYSQL ✦ SQL SERVER ✦ JAVASCRIPT ✦ REST API ✦&nbsp;</span>
+  <span>LANDING PAGES ✦ SAAS ✦ SISTEMAS WEB ✦ MANUTENÇÃO BACKEND ✦ PHP ✦ MYSQL ✦ SQL SERVER ✦ JAVASCRIPT ✦ REST API ✦&nbsp;</span>
+</div></div>
+
+<!-- SERVIÇOS: linhas gigantes + órbita elíptica -->
+<section class="section light" id="servicos">
+  <div class="wrap">
+    <p class="kicker mono">01 — O QUE EU FAÇO</p>
+    <h2 class="h-display scrub-title">Três frentes,<br><span class="shift">um objetivo: <em>resultado.</em></span></h2>
+  </div>
+  <div class="service-lines" id="serviceLines" aria-label="Serviços">
+    <a class="sline solid" href="#contato"><span>LANDING PAGES</span><small>premium · WhatsApp · conversão</small></a>
+    <a class="sline outline" href="#contato"><span>SAAS &amp; SISTEMAS</span><small>login · dashboard · APIs</small></a>
+    <a class="sline solid" href="#contato"><span>BACKEND</span><small>bugs · SQL · performance</small></a>
+    <a class="sline outline" href="#contato"><span>POWER PLATFORM</span><small>Dynamics 365 · Dataverse</small></a>
+  </div>
+  <div class="wrap">
+    <div class="orbit" id="orbit">
+      <svg class="orbit-ellipse" viewBox="0 0 1000 560" preserveAspectRatio="none" aria-hidden="true"><ellipse cx="500" cy="280" rx="470" ry="250" fill="none" stroke="rgba(255,90,31,.55)" stroke-width="2" stroke-dasharray="8 10"/></svg>
+      <div class="orbit-center"><span class="brand-mark big">BH</span><p class="mono">BRUNO<br>HENRIQUE</p></div>
+      <article class="orbit-item"><h3>Landing Pages Premium</h3><p>Página rápida e bonita com botão de WhatsApp e mensagem pronta.</p></article>
+      <article class="orbit-item"><h3>SaaS e Sistemas Web</h3><p>MVP e sistema sob medida: login, dashboard, cadastros e APIs.</p></article>
+      <article class="orbit-item"><h3>Manutenção Backend</h3><p>Bug, lentidão, SQL pesado, integração quebrada. Eu resolvo.</p></article>
+      <article class="orbit-item"><h3>APIs e Integrações</h3><p>REST API, Ajax e conexão entre sistemas e serviços.</p></article>
+      <article class="orbit-item"><h3>Power Platform</h3><p>Power Apps, Power Automate e Dataverse no Dynamics 365.</p></article>
+      <article class="orbit-item"><h3>Relatórios e Dados</h3><p>Consultas e painéis para enxergar o negócio sem achismo.</p></article>
+    </div>
+    <div class="stack">
+      <p class="mono stack-label">STACK PRINCIPAL</p>
+      <ul class="chips"><li>PHP 7/8</li><li>MySQL</li><li>SQL</li><li>SQL Server</li><li>JavaScript</li><li>jQuery</li><li>Ajax</li><li>REST API</li><li>HTML/CSS</li><li>Git</li></ul>
+      <p class="stack-note">Trilha complementar: Power Platform / Dynamics 365 e plugin em C#/.NET. Laravel e ASP.NET estão em evolução — para manutenção, CRUD e API simples eu me viro bem, sem vender como especialidade plena.</p>
     </div>
   </div>
+</section>
 
-  <!-- SERVIÇOS -->
-  <section class="secao" id="servicos">
-    <div class="container">
-      <p class="rotulo rotulo-claro reveal">Serviços</p>
-      <h2 class="reveal">Duas trilhas, sem “faz tudo”.</h2>
-      <p class="secao-sub reveal">Você sabe exatamente o que está contratando, o que entra na entrega e o que fica de fora.</p>
+<!-- MANIFESTO pinado scrubbed -->
+<section class="manifesto" id="manifesto">
+  <div class="manifesto-sticky">
+    <div class="wrap">
+      <p class="kicker mono light-kicker">MANIFESTO — ROLE E VEJA ACENDER</p>
+      <p class="manifesto-text" id="manifestoText">Página bonita que não vende é enfeite. Sistema poderoso que ninguém usa é custo. Eu construo os dois lados: a vitrine que traz o cliente e a engrenagem que segura a operação.</p>
+      <div class="manifesto-bar" aria-hidden="true"><i id="manifestoBar"></i></div>
+    </div>
+  </div>
+</section>
 
-      <div class="trilhas">
-        <article class="trilha reveal tilt">
-          <p class="trilha-numero">01</p>
-          <h3>Sistemas web<br>PHP / MySQL / JavaScript</h3>
-          <p class="trilha-desc">Para quem já tem sistema e precisa que ele volte a funcionar bem — ou para quem ainda controla tudo em planilha e caderno.</p>
-          <ul>
-            <li>Correção de bugs e manutenção de sistema existente</li>
-            <li>Novas telas, cadastros, login, permissões, busca e filtros</li>
-            <li>Relatórios gerenciais e consultas SQL em MySQL e SQL Server</li>
-            <li>Sistema interno sob medida: clientes, orçamentos, ordens de serviço, dashboard</li>
-            <li>Integração com REST API, formulário, e-mail e WhatsApp</li>
-            <li>Laravel: manutenção, CRUD e API simples — conhecimento em evolução, dito com honestidade</li>
-          </ul>
-        </article>
+<!-- PROJETOS: título outline deslizando + cards em arco + wireframe -->
+<section class="section light projects-section" id="projetos">
+  <p class="projects-giant" id="projectsGiant" aria-hidden="true">PROJETOS · PROJETOS · PROJETOS</p>
+  <div class="wrap">
+    <p class="kicker mono">02 — PROJETOS COM DEMO AO VIVO</p>
+    <h2 class="h-display scrub-title">Clique e veja<br><span class="shift">funcionando.</span></h2>
+    <div class="filters" role="group" aria-label="Filtrar projetos">
+      <button type="button" class="filter on" data-filter="todos" aria-pressed="true">Todos</button>
+      <button type="button" class="filter" data-filter="landing" aria-pressed="false">Landing Pages</button>
+      <button type="button" class="filter" data-filter="sistemas" aria-pressed="false">SaaS / Sistemas</button>
+    </div>
+    <p class="filter-status mono" id="filterStatus" aria-live="polite"></p>
+    <div class="projects" id="projectGrid">
+      <article class="card tilt-card" data-category="sistemas"><span class="card-wire mono" aria-hidden="true">demo ao vivo</span>
+        <p class="card-num mono">/01 · SAAS · DEMO</p><h3>OrçaPro — Sistema de Orçamentos</h3>
+        <p>Dashboard do mês, funil de orçamentos, clientes e aba de relatórios com histórico completo. A demo roda no navegador com dados fictícios; a versão real é PHP/MySQL validada com Docker.</p>
+        <ul class="tags"><li>Dashboard</li><li>Kanban</li><li>Relatórios</li></ul>
+        <p class="card-links"><a href="https://demo-sistema-orcamentos.vercel.app" target="_blank" rel="noopener">Abrir demo ↗</a><a href="https://github.com/11Bruno11/sistema-orcamentos-php" target="_blank" rel="noopener">Código ↗</a></p>
+      </article>
+      <article class="card tilt-card" data-category="landing"><span class="card-wire mono" aria-hidden="true">demo ao vivo</span>
+        <p class="card-num mono">/02 · LANDING PAGE · DEMO</p><h3>Este Portfólio</h3>
+        <p>A página que você está vendo: animações ligadas à rolagem, órbita de serviços, manifesto que acende, filtros e slider — HTML, CSS e JavaScript puros, sem framework.</p>
+        <div class="mini-landing" aria-hidden="true"><span class="ml-hero"></span><span class="ml-line w70"></span><span class="ml-line w45"></span><span class="ml-btn">Pedir orçamento</span></div>
+        <ul class="tags"><li>HTML/CSS/JS</li><li>Animação</li><li>Canvas</li></ul>
+        <p class="card-links"><a href="https://portfolio-bruno-v2.vercel.app" target="_blank" rel="noopener">Abrir demo ↗</a></p>
+      </article>
+      <article class="card tilt-card" data-category="landing"><span class="card-wire mono" aria-hidden="true">prévia demonstrativa</span>
+        <p class="card-num mono">/03 · LANDING PAGE · PRÉVIA</p><h3>Prévia — Armação &amp; Solução</h3>
+        <p>Prévia demonstrativa de página de orçamento para vidraçaria: serviços, fotos e botão de WhatsApp com mensagem pronta, feita para a empresa avaliar pelo link.</p>
+        <div class="mini-landing" aria-hidden="true"><span class="ml-hero"></span><span class="ml-line w70"></span><span class="ml-line w45"></span><span class="ml-btn">Pedir orçamento</span></div>
+        <ul class="tags"><li>Conversão</li><li>WhatsApp</li><li>Mobile-first</li></ul>
+        <p class="card-links"><a href="https://previa-armacao-solucao.vercel.app" target="_blank" rel="noopener">Abrir prévia ↗</a></p>
+      </article>
+      <article class="card tilt-card" data-category="landing"><span class="card-wire mono" aria-hidden="true">prévia demonstrativa</span>
+        <p class="card-num mono">/04 · LANDING PAGE · PRÉVIA</p><h3>Prévia — Marcenaria Impacto</h3>
+        <p>Prévia demonstrativa de página de orçamento para marcenaria: identidade, serviços, imagens ilustrativas identificadas, animações e botão “como chegar”.</p>
+        <div class="mini-landing" aria-hidden="true"><span class="ml-hero"></span><span class="ml-line w70"></span><span class="ml-line w45"></span><span class="ml-btn">Pedir orçamento</span></div>
+        <ul class="tags"><li>Conversão</li><li>WhatsApp</li><li>Como chegar</li></ul>
+        <p class="card-links"><a href="https://previa-marcenaria-impacto.vercel.app" target="_blank" rel="noopener">Abrir prévia ↗</a></p>
+      </article>
+    </div>
+    <p class="empty" id="emptyState" hidden>Nenhum projeto nesta categoria ainda. <button type="button" class="linklike" id="resetFilter">Ver todos</button></p>
+  </div>
+</section>
 
-        <article class="trilha trilha-escura reveal tilt">
-          <p class="trilha-numero">02</p>
-          <h3>Power Platform<br>Dynamics 365</h3>
-          <p class="trilha-desc">Para equipe que já usa Microsoft e quer parar de aprovar, avisar e atualizar registro na mão.</p>
-          <ul>
-            <li>App interno em Power Apps (Model-driven) ligado ao Dataverse</li>
-            <li>Automação em Power Automate: aprovação, aviso e e-mail</li>
-            <li>Ajuste de formulário, view, Business Rule e fluxo no Dynamics 365</li>
-            <li>Customização com JavaScript e Ribbon Workbench, solução gerenciada/ALM</li>
-            <li>Plugin simples em C#/.NET para Dataverse, documentado</li>
-            <li>Organização de tabelas e dados no Dataverse</li>
-          </ul>
-        </article>
+<!-- ANTES / DEPOIS -->
+<section class="section dark" id="antes-depois">
+  <div class="wrap">
+    <p class="kicker mono light-kicker">03 — DO RASCUNHO AO AR</p>
+    <h2 class="h-display light-h scrub-title">Arraste e veja<br><span class="shift">a diferença.</span></h2>
+    <p class="section-sub">À esquerda, a página improvisada que o cliente encontra hoje. À direita, a página de orçamento organizada. Arraste com o mouse, com o dedo ou use as setas do teclado no controle abaixo.</p>
+    <div class="compare" id="compare" style="--pos:50%">
+      <div class="compare-layer compare-after" aria-hidden="true"><div class="fake-page good">
+        <p class="fp-brand">MARCENARIA<span>EXEMPLO</span></p><p class="fp-title">Móveis sob medida<br>para sua casa</p>
+        <p class="fp-sub">Cozinhas, guarda-roupas e painéis · Santa Bárbara e região</p>
+        <span class="fp-cta">Pedir orçamento no WhatsApp</span><div class="fp-cards"><i></i><i></i><i></i></div>
+      </div></div>
+      <div class="compare-layer compare-before" aria-hidden="true"><div class="fake-page bad">
+        <p class="fp-brand">empresa (sem logo)</p><p class="fp-title">bem vindo ao nosso site</p>
+        <p class="fp-sub">fazemos serviços em geral, ligue para saber mais... tel: (fixo)</p>
+        <span class="fp-cta bad-cta">clique aqui</span><div class="fp-cards"><i></i><i></i><i></i></div>
+      </div></div>
+      <span class="compare-tag tag-before mono">ANTES</span><span class="compare-tag tag-after mono">DEPOIS</span>
+      <div class="compare-handle" aria-hidden="true"><span>⇔</span></div>
+    </div>
+    <label class="compare-control mono" for="compareRange">COMPARAR
+      <input type="range" id="compareRange" min="0" max="100" value="50" aria-label="Posição do comparador antes e depois">
+    </label>
+    <p class="mock-caption mono">ILUSTRAÇÃO DE CONCEITO — NENHUMA EMPRESA REAL REPRESENTADA</p>
+  </div>
+</section>
+
+<!-- PROCESSO horizontal pinado -->
+<section class="process-section" id="processo">
+  <div class="process-sticky">
+    <div class="wrap">
+      <p class="kicker mono">04 — PROCESSO · CONTINUE ROLANDO →</p>
+      <h2 class="h-display">Do primeiro oi<br><span class="shift">à página no ar.</span></h2>
+    </div>
+    <div class="process-track" id="processTrack">
+      <article class="step"><p class="step-num">01</p><h3>Entender</h3><p>Conversa curta para saber o que você vende, para quem e onde o orçamento trava hoje.</p></article>
+      <article class="step"><p class="step-num">02</p><h3>Desenhar</h3><p>Prévia com a cara da sua empresa — cores, logo, serviços e fotos — para aprovar antes de qualquer compromisso.</p></article>
+      <article class="step"><p class="step-num">03</p><h3>Construir</h3><p>Código limpo e rápido, pensado primeiro para o celular, onde o cliente realmente está.</p></article>
+      <article class="step"><p class="step-num">04</p><h3>Testar</h3><p>Cada botão, filtro e formulário testado de verdade — incluindo o caminho de quem desiste no meio.</p></article>
+      <article class="step"><p class="step-num">05</p><h3>Publicar e evoluir</h3><p>No ar, com WhatsApp, Google e Instagram apontando para o mesmo lugar. Depois, manutenção contínua.</p></article>
+      <article class="step step-cta"><p class="step-num">→</p><h3>Seu projeto aqui</h3><p><a href="https://wa.me/5531971511486" target="_blank" rel="noopener">Chamar no WhatsApp ↗</a></p></article>
+    </div>
+    <div class="process-bar" aria-hidden="true"><i id="processBar"></i></div>
+  </div>
+</section>
+
+<!-- SOBRE: retrato de partículas da foto real + trajetória -->
+<section class="section dark" id="trajetoria">
+  <div class="wrap about-grid">
+    <div>
+      <p class="kicker mono light-kicker">05 — SOBRE · PASSE O MOUSE / TOQUE</p>
+      <h2 class="h-display light-h scrub-title">Quem<br><span class="shift">constrói.</span></h2>
+      <p class="section-sub">Retrato feito de partículas amostradas da minha foto real — mexa o mouse ou o dedo sobre ele. É assim que eu trabalho: detalhe por detalhe, até montar o todo.</p>
+      <div class="accordion">
+        <div class="acc-item">
+          <h3><button type="button" class="acc-btn" aria-expanded="true" aria-controls="acc1" id="accBtn1"><span>FAC Sistemas e Consultoria</span><span class="mono acc-when">2022 — 2025</span><span class="acc-icon" aria-hidden="true">−</span></button></h3>
+          <div class="acc-panel" id="acc1" role="region" aria-labelledby="accBtn1"><p>Desenvolvedor Pleno I por 3 anos e 4 meses. Sistemas web corporativos usados por mais de 10 clientes: PHP 7/8, MySQL, SQL Server, JavaScript, jQuery, Ajax, APIs REST, relatórios, implantação (go-live) e suporte.</p></div>
+        </div>
+        <div class="acc-item">
+          <h3><button type="button" class="acc-btn" aria-expanded="false" aria-controls="acc2" id="accBtn2"><span>AlfaPeople — Dynamics 365</span><span class="mono acc-when">TREINAMENTO</span><span class="acc-icon" aria-hidden="true">+</span></button></h3>
+          <div class="acc-panel" id="acc2" role="region" aria-labelledby="accBtn2" hidden><p>Treinamento em Dynamics 365 com Power Platform — Power Apps, Power Automate e Dataverse — e desenvolvimento de plugin em C#/.NET. Projeto público no GitHub: AlphaPeopleTCC.</p></div>
+        </div>
+        <div class="acc-item">
+          <h3><button type="button" class="acc-btn" aria-expanded="false" aria-controls="acc3" id="accBtn3"><span>Formação</span><span class="mono acc-when">UNA · SENAI</span><span class="acc-icon" aria-hidden="true">+</span></button></h3>
+          <div class="acc-panel" id="acc3" role="region" aria-labelledby="accBtn3" hidden><p>Bacharelado em Sistemas de Informação na Una, em curso desde 2023. Técnico em Sistemas para Web no SENAI. Inglês técnico B1 de leitura e escrita — trabalho assíncrono por escrito funciona bem.</p></div>
+        </div>
+        <div class="acc-item">
+          <h3><button type="button" class="acc-btn" aria-expanded="false" aria-controls="acc4" id="accBtn4"><span>Agora — freelancer</span><span class="mono acc-when">2026 →</span><span class="acc-icon" aria-hidden="true">+</span></button></h3>
+          <div class="acc-panel" id="acc4" role="region" aria-labelledby="accBtn4" hidden><p>Landing pages premium para empresas que vendem por orçamento, SaaS e sistemas web sob medida e manutenção backend para quem já tem sistema e precisa que ele continue de pé.</p></div>
+        </div>
       </div>
     </div>
-  </section>
+    <figure class="particle-wrap">
+      <canvas id="particles" width="520" height="640" aria-label="Retrato de Bruno Henrique formado por partículas que reagem ao toque"></canvas>
+      <figcaption class="mono">PARTÍCULAS DA FOTO REAL — SEM EDIÇÃO DE ROSTO</figcaption>
+    </figure>
+  </div>
+</section>
 
-  <!-- PROJETOS -->
-  <section class="secao secao-projetos" id="projetos">
-    <div class="container">
-      <p class="rotulo reveal">Projetos</p>
-      <h2 class="reveal">Prova, não promessa.</h2>
-      <p class="secao-sub secao-sub-claro reveal">Projeto demonstrativo é identificado como demonstrativo. Nada de cliente ou resultado inventado.</p>
-
-      <div class="projetos">
-        <article class="projeto projeto-destaque reveal">
-          <div class="projeto-visual visual-sistema" aria-hidden="true">
-            <div class="janela">
-              <div class="janela-topo"><span></span><span></span><span></span></div>
-              <div class="janela-corpo">
-                <div class="mini-menu"><i></i><i></i><i></i><i></i></div>
-                <div class="mini-conteudo">
-                  <div class="mini-cards"><b></b><b></b><b></b></div>
-                  <div class="mini-linhas"><i></i><i></i><i></i><i></i></div>
-                </div>
-              </div>
-            </div>
-          </div>
-          <div class="projeto-texto">
-            <p class="projeto-tag">Demonstrativo · demo ao vivo + validado com Docker</p>
-            <h3>Sistema de orçamentos</h3>
-            <p>Sistema interno para pequena empresa sair da planilha: login, dashboard com indicadores, cadastro de clientes e orçamentos com status e busca. Dados fictícios, código aberto para mostrar como trabalho. A demo ao vivo roda no navegador para você testar agora; a versão real é PHP + MySQL, validada com Docker.</p>
-            <p class="tecnologias">PHP · MySQL · PDO · JavaScript · jQuery</p>
-            <div class="projeto-acoes">
-              <a class="botao botao-principal botao-demo" href="https://demo-sistema-orcamentos.vercel.app" target="_blank" rel="noopener">▶ Abrir demo ao vivo</a>
-              <a class="projeto-link" href="https://github.com/11Bruno11/sistema-orcamentos-php" target="_blank" rel="noopener">Ver código no GitHub →</a>
-            </div>
-          </div>
-        </article>
-
-        <article class="projeto reveal tilt">
-          <p class="projeto-tag">Especialização AlfaPeople · Dynamics 365</p>
-          <h3>CRM de Atendimento — AlphaPeople TCC</h3>
-          <p>Projeto da especialização + TCC: tabelas e relacionamentos no Dataverse, aplicativo Model-driven, fluxos no Power Automate, Business Rules, JavaScript, Ribbon Workbench, solução gerenciada e plugin em C# com SDK Dynamics 365.</p>
-          <p class="tecnologias">C#/.NET · Dataverse · Power Apps · Power Automate · JavaScript</p>
-          <p class="projeto-nota">Roda dentro do Dynamics 365, então não tem demo pública — o código e a documentação estão no GitHub.</p>
-          <a class="projeto-link" href="https://github.com/11Bruno11/AlphaPeopleTCC" target="_blank" rel="noopener">Ver no GitHub →</a>
-        </article>
-
-        <article class="projeto reveal tilt">
-          <p class="projeto-tag">Estudo · C#/.NET em evolução</p>
-          <h3>Dungeon Crawler CLI</h3>
-          <p>Jogo de terminal em C#: exploração, combate e progressão. Parte da minha evolução prática em C#/.NET, além do plugin de Dataverse.</p>
-          <p class="tecnologias">C# · .NET · CLI</p>
-          <p class="projeto-nota">É jogo de terminal, então a prova é o código no GitHub.</p>
-          <a class="projeto-link" href="https://github.com/11Bruno11/dungeon-crawler-cli" target="_blank" rel="noopener">Ver no GitHub →</a>
-        </article>
-      </div>
+<!-- CTA FINAL -->
+<section class="cta-final" id="contato">
+  <div class="blueprint" aria-hidden="true"></div>
+  <div class="wrap">
+    <p class="hero-script">tem um projeto em mente?</p>
+    <h2 class="cta-title scrub-title">Vamos tirar<br>do <span class="hl">papel.</span></h2>
+    <p class="cta-sub">Me conta o que você vende ou o sistema que está travando. Resposta direta, sem robô e sem promessa milagrosa.</p>
+    <div class="hero-actions">
+      <a class="btn btn-accent big magnetic" href="https://wa.me/5531971511486?text=Ol%C3%A1%2C%20Bruno!%20Vi%20seu%20portf%C3%B3lio%20e%20quero%20conversar%20sobre%20um%20projeto." target="_blank" rel="noopener">WhatsApp · (31) 97151-1486</a>
+      <a class="btn btn-ghost big magnetic" href="mailto:brunohen0202@gmail.com">brunohen0202@gmail.com</a>
     </div>
-  </section>
-
-  <!-- PROCESSO -->
-  <section class="secao" id="processo">
-    <div class="container">
-      <p class="rotulo rotulo-claro reveal">Como trabalho</p>
-      <h2 class="reveal">Escopo claro antes,<br>surpresa nenhuma depois.</h2>
-      <ol class="passos">
-        <li class="reveal"><span>1</span><h3>Entendo o problema</h3><p>Você me conta o que trava hoje. Eu digo o que dá para fazer, o que não dá e o que eu preciso de você.</p></li>
-        <li class="reveal"><span>2</span><h3>Fecho escopo, prazo e preço</h3><p>Antes de começar: o que entra, o que fica de fora, quando entrega e quanto custa. Mudou o escopo, a gente renegocia antes de fazer.</p></li>
-        <li class="reveal"><span>3</span><h3>Entrego em etapas</h3><p>Código versionado no GitHub, com commits por atualização. Você acompanha o andamento sem depender da minha palavra.</p></li>
-        <li class="reveal"><span>4</span><h3>Documento a entrega</h3><p>README e instruções para você ou sua equipe conseguirem usar e manter o que foi entregue.</p></li>
-      </ol>
-    </div>
-  </section>
-
-  <!-- SOBRE -->
-  <section class="secao secao-sobre" id="sobre">
-    <div class="container sobre-grade">
-      <div class="reveal">
-        <p class="rotulo rotulo-claro">Sobre</p>
-        <h2>Experiência real,<br>nível dito com honestidade.</h2>
-      </div>
-      <div class="sobre-texto reveal">
-        <p>Fui <strong>Desenvolvedor Pleno I na FAC Sistemas e Consultoria</strong> por <strong>3 anos e 4 meses</strong> (fev/2022–jun/2025), desenvolvendo e mantendo sistemas web corporativos usados por <strong>mais de 10 clientes</strong>: PHP 7/8, JavaScript, jQuery, Ajax, MySQL, SQL e SQL Server, com relatórios gerenciais, integração via REST API, implantação/go-live, suporte e troubleshooting.</p>
-        <p>Depois fiz <strong>especialização em Dynamics 365 e Power Platform na AlfaPeople</strong> — Power Apps, Power Automate, Dataverse, Model-driven, Business Rules e plugin em <strong>C#/.NET</strong>. Laravel e ASP.NET são conhecimento prático em evolução: pouco contato até aqui, mas base de lógica para atuar com autonomia em manutenção, CRUD e API simples. Não me anuncio como especialista nessas stacks.</p>
-        <p>Formação: <strong>Sistemas de Informação na Una</strong> (em curso desde 2023) e <strong>Técnico em Sistemas para Web no SENAI</strong>. Comunicação assíncrona por escrito, em português ou <strong>inglês técnico B1 de leitura e escrita</strong> — sem chamada em inglês.</p>
-        <ul class="stack" aria-label="Tecnologias">
-          <li>PHP 7/8</li><li>MySQL</li><li>SQL Server</li><li>SQL</li><li>JavaScript</li><li>jQuery</li><li>Ajax</li><li>REST API</li><li>HTML</li><li>CSS</li>
-          <li>Power Apps</li><li>Power Automate</li><li>Dataverse</li><li>Dynamics 365</li><li>C#/.NET</li><li>Laravel (em evolução)</li><li>ASP.NET (em evolução)</li><li>Git</li>
-        </ul>
-      </div>
-    </div>
-  </section>
-
-  <!-- CTA -->
-  <section class="cta">
-    <div class="container cta-conteudo reveal">
-      <h2>Tem um sistema para consertar<br>ou um processo para automatizar?</h2>
-      <p>Me conta o problema. Eu respondo com o caminho, o prazo e o preço — sem compromisso.</p>
-      <div class="hero-acoes">
-        <a class="botao botao-principal" href="https://wa.me/5531971511486?text=Ol%C3%A1%20Bruno%2C%20vi%20seu%20portf%C3%B3lio%20e%20quero%20falar%20sobre%20um%20sistema/automa%C3%A7%C3%A3o." target="_blank" rel="noopener">WhatsApp (31) 97151-1486</a>
-        <a class="botao botao-contorno" href="mailto:brunohen0202@gmail.com">Enviar e-mail</a>
-        <a class="botao botao-contorno" href="https://www.linkedin.com/in/bruno-henrique-costa" target="_blank" rel="noopener">LinkedIn</a>
-        <a class="botao botao-contorno" href="https://github.com/11Bruno11" target="_blank" rel="noopener">GitHub</a>
-      </div>
-    </div>
-  </section>
+    <p class="cta-links mono">
+      <a href="https://github.com/11Bruno11" target="_blank" rel="noopener">GITHUB ↗</a>
+      <a href="https://www.linkedin.com/in/bruno-henrique-costa" target="_blank" rel="noopener">LINKEDIN ↗</a>
+      <a href="https://demo-sistema-orcamentos.vercel.app" target="_blank" rel="noopener">DEMO ORÇAPRO ↗</a>
+    </p>
+  </div>
+  <p class="footer-giant" id="footerGiant" aria-hidden="true">BRUNO HENRIQUE</p>
+</section>
 </main>
 
-<footer class="rodape">
-  <div class="container rodape-conteudo">
-    <p><strong>Bruno Henrique</strong> · Desenvolvedor Full Stack e Power Platform</p>
-    <p><a href="https://wa.me/5531971511486?text=Ol%C3%A1%20Bruno%2C%20vi%20seu%20portf%C3%B3lio%20e%20quero%20falar%20sobre%20um%20sistema/automa%C3%A7%C3%A3o." target="_blank" rel="noopener">WhatsApp (31) 97151-1486</a> · <a href="mailto:brunohen0202@gmail.com">brunohen0202@gmail.com</a> · <a href="https://github.com/11Bruno11" target="_blank" rel="noopener">GitHub</a> · <a href="https://www.linkedin.com/in/bruno-henrique-costa" target="_blank" rel="noopener">LinkedIn</a></p>
-  </div>
-</footer>
+<footer class="footer"><p class="mono">© 2026 BRUNO HENRIQUE · LANDING PAGES · SAAS · MANUTENÇÃO BACKEND</p></footer>
+
+<nav class="pill-nav" aria-label="Navegação principal">
+  <a href="#inicio">Início</a><a href="#servicos">Serviços</a><a href="#projetos">Projetos</a><a href="#processo">Processo</a><a href="#trajetoria" class="pill-wide">Trajetória</a>
+  <a class="pill-cta" href="https://wa.me/5531971511486?text=Ol%C3%A1%2C%20Bruno!%20Vi%20seu%20portf%C3%B3lio%20e%20quero%20conversar%20sobre%20um%20projeto." target="_blank" rel="noopener">WhatsApp ↗</a>
+</nav>
 
 <script src="js/main.js" defer></script>
 </body>
